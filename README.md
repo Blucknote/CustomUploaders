@@ -1,8 +1,11 @@
+
+
 # CustomUploaders
 ShareX custom uploaders for telegram using bot api
 
 #### Download Custom Uploaders 
 https://github.com/Blucknote/CustomUploaders/archive/master.zip
+Extract the downloaded zip file before importing it.
 
 #### Obtain token from [BotFather](https://t.me/BotFather)
 ![token](https://imgur.com/rgjUmS2.png)
